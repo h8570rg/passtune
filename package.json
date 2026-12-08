@@ -35,7 +35,7 @@
     "@conform-to/zod": "1.21.3",
     "@heroui/react": "3.2.8",
     "@heroui/styles": "3.2.8",
-    "@iconify/react": "6.0.4",
+    "@iconify/react": "6.0.5",
     "@supabase/ssr": "0.12.7",
     "@supabase/supabase-js": "2.120.0",
     "@tailwindcss/postcss": "4.3.5",
