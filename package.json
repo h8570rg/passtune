@@ -56,7 +56,7 @@
   "devDependencies": {
     "@next/env": "16.5.1",
     "@playwright/test": "1.65.2",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "cspell": "10.7.0",
