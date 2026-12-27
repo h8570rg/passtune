@@ -277,8 +277,8 @@ importers:
         specifier: 1.99.0
         version: 1.99.0
       oxlint-tailwindcss:
-        specifier: 1.17.4
-        version: 1.17.4
+        specifier: 1.18.0
+        version: 1.18.0
       supabase:
         specifier: 3.8.0
         version: 3.8.0
@@ -2033,8 +2033,8 @@ packages:
       vite-plus:
         optional: true
 
-  oxlint-tailwindcss@1.17.4:
-    resolution: {integrity: sha512-yicwJObqyNH9LwX2v91yg82gbhHC9VbZHlxBZ8nTaGz1ZqcmtPMfJqoxvAJ109YZcvPJN7ae1uXuhySK2BMyuQ==}
+  oxlint-tailwindcss@1.18.0:
+    resolution: {integrity: sha512-LfTCLaSQAs2YB2NYikv+X15JNLy6+ZlouLKy4PfDaMXdni2zcDQI5MIfXPJXHL92JXQJOWkg5kjvLwdKqkICgA==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   oxlint@1.99.0:
@@ -3590,7 +3590,7 @@ snapshots:
       '@oxfmt/binding-win32-ia32-msvc': 0.84.0
       '@oxfmt/binding-win32-x64-msvc': 0.84.0
 
-  oxlint-tailwindcss@1.17.4:
+  oxlint-tailwindcss@1.18.0:
     dependencies:
       '@tailwindcss/node': 4.3.5
       tailwindcss: 4.3.5
