@@ -186,11 +186,11 @@ importers:
   .:
     dependencies:
       '@conform-to/react':
-        specifier: 1.21.5
-        version: 1.21.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.22.0
+        version: 1.22.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@conform-to/zod':
-        specifier: 1.21.5
-        version: 1.21.5(zod@4.6.7)
+        specifier: 1.22.0
+        version: 1.22.0(zod@4.6.7)
       '@heroui/react':
         specifier: 3.2.9
         version: 3.2.9(@internationalized/date@3.12.4)(react-aria-components@1.23.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-aria@3.54.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(tailwindcss@4.3.5)
@@ -295,17 +295,17 @@ packages:
     resolution: {integrity: sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA==}
     engines: {node: '>=10'}
 
-  '@conform-to/dom@1.21.5':
-    resolution: {integrity: sha512-HMQ4Jt0sg7K4puW/JFCDBqahHz3+INAbmyGSMs0BrPDFpzHAfwl6AhbqZztrZjefTopDlTFnXvMFgIHrmfwJyg==}
+  '@conform-to/dom@1.22.0':
+    resolution: {integrity: sha512-H30+08bx0NRQuZ2zbh46ujturPFzmx0WaZoU3nCFGIKufZWizYZkaYKueoViwEtW1KKQrtpQ4QR4mWNyPTzscg==}
 
-  '@conform-to/react@1.21.5':
-    resolution: {integrity: sha512-gRsqCNswfUgFhU28TpV+LSTKbYmWiqCS2u7G+WulZdD4elcaDEyFQxTMk3edsKlHzth0Gf0KEItrNQ1+ac231w==}
+  '@conform-to/react@1.22.0':
+    resolution: {integrity: sha512-I5v8bz0eym92aCRviPRQFVzfR3fL8YUORnTtzZGtS3i6CRyrOV/uSvL7WfKHaIff2cbWnTDB3bnjjpSdjlJwYw==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
 
-  '@conform-to/zod@1.21.5':
-    resolution: {integrity: sha512-dR2xlyepUTaYOZY+g67gYajCHxz4108F5chkO/yKVKs8Iheu7vRzlJGB9qeh4ww9jEQ2qMBqPWEWpJkedX1/RA==}
+  '@conform-to/zod@1.22.0':
+    resolution: {integrity: sha512-FOnxkXUccyzhST7L6vFZi8AC98ymQH3+l8qOiP+rY848ppA6Y6hNf1YXvVPiWNdTpAcdf//BrNb8horVn9ppZw==}
     peerDependencies:
       zod: ^3.21.0 || ^4.0.0
 
@@ -2337,17 +2337,17 @@ snapshots:
 
   '@alloc/quick-lru@5.3.0': {}
 
-  '@conform-to/dom@1.21.5': {}
+  '@conform-to/dom@1.22.0': {}
 
-  '@conform-to/react@1.21.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@conform-to/react@1.22.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@conform-to/dom': 1.21.5
+      '@conform-to/dom': 1.22.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@conform-to/zod@1.21.5(zod@4.6.7)':
+  '@conform-to/zod@1.22.0(zod@4.6.7)':
     dependencies:
-      '@conform-to/dom': 1.21.5
+      '@conform-to/dom': 1.22.0
       zod: 4.6.7
 
   '@cspell/cspell-bundled-dicts@10.7.0':
